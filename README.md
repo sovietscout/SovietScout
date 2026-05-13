@@ -1,28 +1,30 @@
-## Hi there 👋
+# ritobhash.
+_Computation, systems, and economic infrastructure._
 
-<!--
-**SovietScout/SovietScout** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Most projects begin with one of three things:
+- missing tooling
+- inaccessible information
+- systems that need modelling
 
-Here are some ideas to get you started:
+Current interests:
+- econometrics and inference
+- networked systems and simulations
+- distributed/backend engineering
+- computational social science
+- spatial and urban systems
+- protocol and API analysis
+- information infrastructure
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Typical work involves:
+- data pipelines
+- reverse engineering
+- asynchronous systems
+- statistical analysis
+- mathematical modelling
+- automation
+- low-level tooling
 
-I'm **Ritobhash**, a student of economics with interests in development, political science, and philosophy. This page is a humble attempt at distilling data and policy into insights for the layman.
+I mostly build analytical and research infrastructure rather than finished products.
 
-#### **About Me**  
-- **Skills:** Proficient in Python, R, Julia, SQL, Stata, Tableau, and Power BI.  
-- **Interests:** Data analysis, policy research, and voting theory.  
-- **Current Work:** Exploring spatial voting models and quantifying electorates.  
-
-#### **My Work**  
-- **Data Projects:** Exploratory data analysis to visualisations using Python, R and Julia.
-- **Policy Analysis:** Applying economic and political theory to real-world issues, especially in development and welfare.  
-- **Learning in Public:** Experimenting with new tools and techniques, sharing my progress along the way.  
+The recurring theme across projects is understanding how complex systems behave:
+markets, platforms, institutions, cities, networks, and the information flowing through them.
