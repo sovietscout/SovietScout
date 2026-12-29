@@ -1,30 +1,23 @@
 # ritobhash.
-_Computation, systems, and economic infrastructure._
 
-Most projects begin with one of three things:
-- missing tooling
-- inaccessible information
-- systems that need modelling
+_Economics, computation, and systems engineering._
 
-Current interests:
-- econometrics and inference
-- networked systems and simulations
-- distributed/backend engineering
-- computational social science
-- spatial and urban systems
-- protocol and API analysis
-- information infrastructure
+I work on computational problems in economics and the social sciences, alongside software and systems engineering. My projects involve studying economic and social systems, working with data that is difficult to obtain or use, and building software to support empirical analysis and simulation.
 
-Typical work involves:
-- data pipelines
-- reverse engineering
-- asynchronous systems
-- statistical analysis
-- mathematical modelling
-- automation
-- low-level tooling
+**Research interests**
 
-I mostly build analytical and research infrastructure rather than finished products.
+- Econometrics and statistical inference
+- Computational social science
+- Network analysis and simulation
+- Spatial analysis and urban economics
+- Protocols, APIs, and information infrastructure
 
-The recurring theme across projects is understanding how complex systems behave:
-markets, platforms, institutions, cities, networks, and the information flowing through them.
+**Technical work**
+
+- Data acquisition, processing, and pipelines
+- Statistical modelling and empirical analysis
+- Reverse engineering and API analysis
+- Automation and systems programming
+- Research software and analytical tooling
+
+Most of my projects are research tools, experiments, or infrastructure rather than standalone products. I am interested in building things that make otherwise difficult analysis possible.
